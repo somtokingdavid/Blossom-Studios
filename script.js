@@ -4,7 +4,8 @@ const timings = {
   birthday: 8000,
   portrait: 10000,
   baby: 12000,
-  graduation: 14000
+  graduation: 14000,
+  andmanymore: 4000
 };
 
 document.querySelectorAll('.card').forEach(card => {
